@@ -1,0 +1,16 @@
+# PrestaShop
+/app/config/parameters.php
+
+# PrestaShop cache and logs
+/var/cache/
+/var/logs/
+/img/tmp/
+/upload/
+/download/
+/mails/
+/themes/*/cache/
+
+# Git
+.DS_Store
+.vscode
+.idea
