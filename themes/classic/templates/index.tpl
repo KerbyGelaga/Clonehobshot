@@ -26,7 +26,6 @@
 
     {block name='page_content_container'}
       <section id="content" class="page-home">
-        <h1>commit test</h1> 
         {block name='page_content_top'}{/block}
           
         {block name='page_content'}
