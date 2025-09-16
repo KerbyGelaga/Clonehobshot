@@ -1,6 +1,7 @@
 # PrestaShop
 /app/config/parameters.php
 /.htaccess
+/img/
 
 # PrestaShop cache and logs
 /var/cache/
