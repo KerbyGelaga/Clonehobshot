@@ -26,8 +26,8 @@
 
     {block name='page_content_container'}
       <section id="content" class="page-home">
+      <h1> commit test 9/16/25 </h1>
         {block name='page_content_top'}{/block}
-          <h1> Commit test </h1>
         {block name='page_content'}
           {block name='hook_home'}
             {$HOOK_HOME nofilter}
